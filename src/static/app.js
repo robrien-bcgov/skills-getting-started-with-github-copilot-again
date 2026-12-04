@@ -76,7 +76,8 @@ document.addEventListener("DOMContentLoaded", () => {
                     row.remove();
                   }
                 }
-                activityCard.querySelector(".spots-left").textContent = result.spots_left;
+                activityCard.querySelector(".spots-left").textContent =
+                  details.max_participants - participantsList.children.length;
                 if (participantsList.children.length === 0) {
                   participantsList.remove();
                   const emptyMessage = document.createElement("p");
