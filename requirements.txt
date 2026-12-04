@@ -1,4 +1,7 @@
 fastapi
+# FastAPI 0.165.1 uses the pre-1.46 OpenTelemetry logger signature.
+opentelemetry-api>=1.44,<1.46
 uvicorn
-httpx
+httpx2
 watchfiles
+pytest
